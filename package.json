@@ -21,7 +21,7 @@
     "axios": "^1.6.2",
     "bullmq": "4.13.2",
     "cloudinary": "^1.41.0",
-    "ethers": "^6.8.1",
+    "ethers": "^6.17.0",
     "ffmpeg-static": "^5.2.0",
     "file-type": "^18.7.0",
     "fluent-ffmpeg": "^2.1.2",
